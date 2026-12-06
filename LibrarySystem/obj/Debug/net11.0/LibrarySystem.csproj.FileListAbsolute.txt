@@ -1,0 +1,16 @@
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\bin\Debug\net11.0\LibrarySystem.exe
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\bin\Debug\net11.0\LibrarySystem.deps.json
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\bin\Debug\net11.0\LibrarySystem.runtimeconfig.json
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\bin\Debug\net11.0\LibrarySystem.runtimeconfig.dev.json
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\bin\Debug\net11.0\LibrarySystem.dll
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\bin\Debug\net11.0\LibrarySystem.pdb
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\obj\Debug\net11.0\LibrarySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\obj\Debug\net11.0\LibrarySystem.AssemblyInfoInputs.cache
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\obj\Debug\net11.0\LibrarySystem.AssemblyInfo.cs
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\obj\Debug\net11.0\LibrarySystem.csproj.CoreCompileInputs.cache
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\obj\Debug\net11.0\LibrarySystem.dll
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\obj\Debug\net11.0\refint\LibrarySystem.dll
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\obj\Debug\net11.0\LibrarySystem.pdb
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\obj\Debug\net11.0\LibrarySystem.genruntimeconfig.cache
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\obj\Debug\net11.0\ref\LibrarySystem.dll
+C:\Users\mnme0\Documents\C#\Projects\LibrarySystem\obj\Debug\net11.0\LibraryS.702885DD.Up2Date
